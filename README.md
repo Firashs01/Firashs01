@@ -1,30 +1,22 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=190&section=header&text=Firas%20Hasni&fontSize=46&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20Tooling%20%26%20Agentic%20Workflows&descAlignY=62&descSize=16" width="100%" alt="Firas Hasni Header" />
+  <img src="./assets/header.svg" width="100%" alt="Firas Hasni — Full Stack & AI Developer" />
 
-  <a href="https://firashasni.tn">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Full-Stack+Apps%2C+Desktop+Tools+%26+AI+Agents;Model+Context+Protocol+(MCP)+%26+LLM+Automation;Web+%E2%80%A2+Electron+%E2%80%A2+Browser+Extensions+%E2%80%A2+Applied+AI" alt="Typing SVG" />
-  </a>
-
-  <p>
-    <a href="https://firashasni.tn"><img src="https://img.shields.io/badge/Portfolio-firashasni.tn-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-    <a href="mailto:firashosni35@gmail.com"><img src="https://img.shields.io/badge/Email-firashosni35%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    <a href="https://t.me/Firashs"><img src="https://img.shields.io/badge/Telegram-%40Firashs-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <p align="center">
+    <a href="https://firashasni.tn"><img src="https://img.shields.io/badge/Portfolio-firashasni.tn-0f172a?style=flat-square&logo=google-chrome&logoColor=38bdf8" alt="Portfolio" /></a>
+    <a href="mailto:firashosni35@gmail.com"><img src="https://img.shields.io/badge/Email-firashosni35%40gmail.com-0f172a?style=flat-square&logo=gmail&logoColor=f87171" alt="Email" /></a>
+    <a href="https://t.me/Firashs"><img src="https://img.shields.io/badge/Telegram-%40Firashs-0f172a?style=flat-square&logo=telegram&logoColor=38bdf8" alt="Telegram" /></a>
   </p>
 </div>
 
 ---
 
-### 🧑‍💻 About Me
+### ✨ About Me
 
-```ts
-const firas = {
-  role: "Full Stack & AI Developer",
-  focus: ["AI Agent Tooling (MCP)", "LLM Automation", "Web & Electron Apps", "Browser Extensions"],
-  currentlyBuilding: "Cross-agent memory systems, AI CLI wrappers & automated job/CV pipelines",
-  languages: ["English", "French", "Arabic"],
-  motto: "Ship practical tools that bridge clean UX with applied AI."
-};
-```
+> *Designing practical software that bridges clean user experience with applied AI.*
+
+- 🔭 **Currently Building:** Cross-agent memory systems (**MCP**), AI CLI desktop wrappers, and automated job & CV pipelines
+- 🧩 **Core Focus:** Full-stack web applications, Electron desktop utilities, Chromium Manifest V3 extensions, and LLM tooling
+- 🌍 **Languages:** English · French · Arabic
 
 ---
 

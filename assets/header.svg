@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="100%" height="180" role="img" aria-label="Firas Hasni — Full Stack &amp; AI Developer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="180" rx="16" fill="url(#bg)"/>
+  <rect width="880" height="180" rx="16" fill="url(#glow1)"/>
+  <rect width="880" height="180" rx="16" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="878.5" height="178.5" rx="15.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Subtle AI node constellation on the right -->
+  <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2" fill="none">
+    <line x1="700" y1="48" x2="765" y2="75"/>
+    <line x1="765" y1="75" x2="825" y2="45"/>
+    <line x1="765" y1="75" x2="740" y2="130"/>
+    <line x1="740" y1="130" x2="815" y2="122"/>
+    <line x1="825" y1="45" x2="815" y2="122"/>
+  </g>
+  <g fill="#38bdf8" fill-opacity="0.55">
+    <circle cx="700" cy="48" r="3"/>
+    <circle cx="765" cy="75" r="4"/>
+    <circle cx="825" cy="45" r="2.8"/>
+    <circle cx="740" cy="130" r="3"/>
+    <circle cx="815" cy="122" r="3.5"/>
+  </g>
+
+  <!-- Main Typography -->
+  <text x="48" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">
+    Firas Hasni
+  </text>
+
+  <rect x="48" y="88" width="220" height="2.5" rx="1.25" fill="url(#accentLine)"/>
+
+  <text x="48" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#38bdf8">
+    Full Stack &amp; AI Developer  ·  Agentic Workflows &amp; Developer Tooling
+  </text>
+
+  <text x="48" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#94a3b8">
+    Web Apps  •  Electron Utilities  •  Browser Extensions  •  MCP &amp; Applied AI
+  </text>
+</svg>
